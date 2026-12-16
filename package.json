@@ -55,10 +55,10 @@
     "ts-plugin-sort-import-suggestions": "1.0.4"
   },
   "devDependencies": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "npm-run-all": "4.1.5",
     "react": "19.3.1",
-    "release-it": "21.2.0",
+    "release-it": "21.3.0",
     "typescript": "7.0.2"
   },
   "engines": {
